@@ -1,0 +1,30 @@
+2026-07-16 16:08:22,055 - INFO - Pipeline started
+2026-07-16 16:08:22,088 - INFO - Extracted 4930 rows from the CSV file.
+2026-07-16 16:08:22,106 - INFO - Rows before cleaning: 4930, Rows after cleaning: 4917
+2026-07-16 16:08:22,259 - INFO - Loaded 4917 rows into the operations table.
+2026-07-16 16:08:22,259 - INFO - Pipeline completed successfully.
+2026-07-16 16:59:58,762 - INFO - Extracted 4930 rows from the CSV file.
+2026-07-16 17:00:08,400 - INFO - Rows before cleaning: 4930, Rows after cleaning: 4917
+2026-07-16 17:00:14,923 - INFO - 	5 expectation(s) included in expectation_suite.
+2026-07-17 09:01:32,050 - INFO - Pipeline started
+2026-07-17 09:01:32,106 - INFO - Extracted 4930 rows from the CSV file.
+2026-07-17 09:01:32,156 - INFO - Rows before cleaning: 4930, Rows after cleaning: 4917
+2026-07-17 09:01:32,194 - INFO - 	5 expectation(s) included in expectation_suite.
+2026-07-17 09:01:32,229 - INFO - Data validation passed.
+2026-07-17 09:01:32,515 - INFO - Loaded 4917 rows into the operations table.
+2026-07-17 09:01:32,516 - INFO - Pipeline completed successfully.
+2026-07-17 09:04:59,358 - INFO - Pipeline started
+2026-07-17 09:04:59,382 - INFO - Extracted 4930 rows from the CSV file.
+2026-07-17 09:04:59,402 - INFO - Rows before cleaning: 4930, Rows after cleaning: 4917
+2026-07-17 09:04:59,416 - INFO - 	5 expectation(s) included in expectation_suite.
+2026-07-17 09:04:59,430 - INFO - Data validation passed.
+2026-07-17 09:04:59,587 - INFO - Loaded 4917 rows into the operations table.
+2026-07-17 09:04:59,587 - INFO - Pipeline completed successfully.
+2026-07-17 09:12:14,867 - INFO - Pipeline started
+2026-07-17 09:12:14,896 - INFO - Extracted 4930 rows from the CSV file.
+2026-07-17 09:12:14,920 - INFO - Rows before cleaning: 4930, Rows after cleaning: 4917
+2026-07-17 09:12:14,942 - INFO - 	5 expectation(s) included in expectation_suite.
+2026-07-17 09:12:14,956 - INFO - Data validation passed.
+2026-07-17 09:12:15,236 - INFO - Loaded 4917 rows into the operations table.
+2026-07-17 09:12:15,237 - INFO - Pipeline completed successfully.
+2026-07-17 09:12:15,237 - INFO - Pipeline ended at: 2026-07-17 09:12:15.237193
