@@ -28,7 +28,8 @@ week4_etl_pipeline/
 ├── pipeline.log
 ├── requirements.txt
 ├── run_pipeline.py
-└── README.md
+├── README.md
+└──Week4_Technical_Brief_Shantelle_Wambui_Kungu.pdf
 ```
 
 ---
@@ -151,6 +152,19 @@ After a successful run:
 - Pipeline execution details are saved in `pipeline.log`.
 
 ---
+## Technical Brief
+
+The Week 4 Technical Brief is included in this repository.
+
+📄 **[Week4_Technical_Brief_Shantelle_Wambui_Kungu.pdf](Week4_Technical_Brief_Shantelle_Wambui_Kungu.pdf)**
+
+The brief discusses:
+- The risks of manual data entry.
+- Why automated data pipelines are important.
+- The business benefits of automation, including reduced errors, time savings, and faster decision-making.
+
+---
+
 
 ## Author
 
